@@ -11,7 +11,9 @@
 
 **Обход блокировок • Белые списки • Сетевые ограничения**
 
-[🌐 Официальный сайт](https://continentalvps.com/?utm_source=gh) • [🚀 Подключить VPN](https://t.me/continentalagent?start=gh) • [💬 Сообщество](https://github.com/ContinentalVPN/continental-vpn/discussions)
+[![ПОДКЛЮЧИТЬ VPN](https://img.shields.io/badge/ПОДКЛЮЧИТЬ_VPN-D4AF37?style=for-the-badge&logo=telegram&logoColor=black)](https://t.me/continentalagent?start=gh)
+[![ОФИЦИАЛЬНЫЙ САЙТ](https://img.shields.io/badge/ОФИЦИАЛЬНЫЙ_САЙТ-111111?style=for-the-badge&logoColor=D4AF37)](https://continentalvpn.github.io/continental-vpn/)
+[![СООБЩЕСТВО](https://img.shields.io/badge/СООБЩЕСТВО-D4AF37?style=for-the-badge&logo=github&logoColor=black)](https://github.com/ContinentalVPN/continental-vpn/discussions)
 
 ---
 
